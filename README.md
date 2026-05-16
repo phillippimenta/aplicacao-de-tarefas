@@ -1,70 +1,202 @@
-# Getting Started with Create React App
+# 📝 Aplicacao-de-tarefas React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Projeto desenvolvido em React para gerenciamento de tarefas, utilizando React Router, Context API, Hooks e persistência com localStorage.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+# 📚 Sobre o Projeto
 
-### `npm start`
+Esta aplicação permite ao usuário:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- ➕ Adicionar tarefas
+- 📋 Visualizar tarefas
+- ✏️ Editar tarefas
+- ❌ Excluir tarefas
+- 💾 Persistir dados no localStorage
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+O projeto foi desenvolvido com foco na prática de:
 
-### `npm test`
+- React Hooks
+- Context API
+- React Router
+- Gerenciamento de estado global
+- Componentização
+- Persistência de dados
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+# 🚀 Tecnologias Utilizadas
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- React
+- React Router DOM
+- JavaScript
+- HTML5
+- CSS3
+- Context API
+- localStorage
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# 📂 Estrutura do Projeto
 
-### `npm run eject`
+```txt
+src/
+│
+├── components/
+│   ├── TaskForm.js
+│   └── TaskList.js
+│
+├── context/
+│   └── TaskContext.js
+│
+├── pages/
+│   ├── Home.js
+│   └── AddTask.js
+│
+├── App.js
+└── index.js
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# ⚙️ Funcionalidades
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## ✅ CRUD de tarefas
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+A aplicação possui operações completas de CRUD:
 
-## Learn More
+- Criar tarefa
+- Ler tarefas
+- Atualizar tarefa
+- Excluir tarefa
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# 🔄 Persistência de Dados
 
-### Code Splitting
+As tarefas são armazenadas no navegador utilizando:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```javascript
+localStorage;
+```
 
-### Analyzing the Bundle Size
+Assim, os dados permanecem salvos mesmo após atualizar ou fechar a aplicação.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+# 🧠 Conceitos Aplicados
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## React Router
 
-### Advanced Configuration
+Utilizado para navegação entre páginas:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Home
+- Adicionar Tarefa
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Context API
 
-### `npm run build` fails to minify
+Responsável pelo gerenciamento global das tarefas.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## Hooks
+
+### useState
+
+Gerenciamento de estado local.
+
+### useEffect
+
+Persistência e carregamento de dados.
+
+### useContext
+
+Consumo do contexto global.
+
+---
+
+# ▶️ Como Executar o Projeto
+
+## 1. Clone o repositório
+
+```bash
+git clone <url-do-repositorio>
+```
+
+---
+
+## 2. Acesse a pasta do projeto
+
+```bash
+cd aplicacao-de-tarefas
+```
+
+---
+
+## 3. Instale as dependências
+
+```bash
+npm install
+```
+
+---
+
+## 4. Execute a aplicação
+
+```bash
+npm start
+```
+
+---
+
+# 🖥️ Aplicação em Execução
+
+O projeto será executado em:
+
+```txt
+http://localhost:3000
+```
+
+---
+
+# 📦 Build de Produção
+
+Para gerar a build:
+
+```bash
+npm run build
+```
+
+---
+
+# 🎯 Objetivo do Projeto
+
+Este projeto foi desenvolvido para praticar:
+
+- Estruturação de aplicações React
+- Gerenciamento de estado global
+- Navegação entre páginas
+- Manipulação de listas
+- Persistência de dados no navegador
+
+---
+
+# 📖 Aprendizados
+
+Durante o desenvolvimento foram praticados conceitos importantes do ecossistema React, como:
+
+- Componentização
+- Fluxo de dados
+- Hooks
+- Context API
+- React Router
+- Organização de pastas
+- CRUD completo
+
+---
+
+# 👨‍💻 Autor
+
+Projeto desenvolvido por Phillip Eduardo Pimenta Forte para fins de estudo e certificação no curso DevStart.
